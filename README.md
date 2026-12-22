@@ -1,6 +1,6 @@
-# AI Traffic Management
+# Synthetic traffic policy selection demonstration
 
-Synthetic contextual bandit policy selection; not the published DQN controller.
+A tabular Q-learning example illustrating adaptive policy selection; not the published DQN controller.
 
 ## Run locally
 
@@ -10,4 +10,6 @@ python demo.py
 
 ## Status
 
-AI-assisted demonstration, pending execution and validation. No original research results claimed.
+AI-assisted starter implementation for portfolio development. Execution and validation are pending. No measured research results are claimed.
+
+[Portfolio](https://ainaz2021.github.io/)
